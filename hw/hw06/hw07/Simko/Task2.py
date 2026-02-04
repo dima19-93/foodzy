@@ -21,7 +21,7 @@ if your_choice == "rectangle":
     length = float(input("Enter length of rectangle: "))
     width = float(input("Enter width of rectangle: "))
     print(f"Area of rectangle: {round(function_rectangle_area(length, width), 2)}")
-elif your_choice == "triangle":
+elif your_choice == "triangle": 
     base = float(input("Enter base of triangle: "))
     height = float(input("Enter height of triangle: "))
     print(f"Area of triangle: {round(function_triangle_area(base, height), 2)}")
