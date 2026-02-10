@@ -1,3 +1,4 @@
 *.pem
 **/*.pem
 /etc/letsencrypt/**/*.pem
+venv/
